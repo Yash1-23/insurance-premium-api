@@ -28,10 +28,15 @@ Docker for containerization
 Render for deployment
 
 API Endpoints
+
 Endpoint	Method	Description
+
 /	GET	Health check / root endpoint
+
 /predict	POST	Predict insurance premium
+
 Example Request Payload
+
 json
 {
   "age": 62,
