@@ -56,17 +56,22 @@ json
 # Running Locally Using Docker
 
 bash
-docker build -t insurance-api .
+docker build -t insurance-premium-api .
 
-docker run -p 8000:8000 insurance-api
+docker run -p 8000:8000 insurance-premium-api
 
 Access API at http://localhost:8000
 
 Without Docker
+
 bash
+
 pip install -r requirements.txt
+
 uvicorn app:app --reload
+
 Project Structure
+
 text
 insurance-premium-api/
 │
